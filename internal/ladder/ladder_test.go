@@ -4,15 +4,15 @@ import "testing"
 
 func TestIsOneLetterApart(t *testing.T) {
 	cases := []struct {
-		name		string
-		src			string
-		dest		string
-		want		bool
-	} {
+		name string
+		src  string
+		dest string
+		want bool
+	}{
 		{name: "One letter difference", src: "cord", dest: "cold", want: true},
-		{name: "Identical words", src: "cold", dest: "cold", want: false}, // This user hasn't changed anything
+		{name: "Identical words", src: "cold", dest: "cold", want: false}, 
 		{name: "Different lengths", src: "cords", dest: "cord", want: false},
-		{name: "Different cases", src: "cOrD", dest: "CoLd", want: true}, // I am not sure this function is supposed to handle letter case
+		{name: "Different cases", src: "cOrD", dest: "CoLd", want: false}, 
 	}
 
 	for _, test_case := range cases {
