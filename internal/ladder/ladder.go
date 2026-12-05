@@ -19,5 +19,5 @@ func OneLetterApart(src, dest string) bool {
 		}
 	}
 
-	return diffCount != 0
+	return diffCount == 1
 }
