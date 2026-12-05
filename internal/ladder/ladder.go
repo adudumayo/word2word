@@ -5,12 +5,18 @@ func OneLetterApart(src, dest string) bool {
 	destRunes := []rune(dest)
 	diffCount := 0
 
-	if len(srcRunes) != len(destRunes) { return false }
+	if len(srcRunes) != len(destRunes) {
+		return false
+	}
 
 	for i := 0; i < len(srcRunes); i++ {
-		if srcRunes[i] != destRunes[i] { diffCount += 1 }
+		if srcRunes[i] != destRunes[i] {
+			diffCount += 1
+		}
 
-		if diffCount > 1 { return false }
+		if diffCount > 1 {
+			return false
+		}
 	}
 
 	return true
