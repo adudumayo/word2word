@@ -10,9 +10,10 @@ func TestIsOneLetterApart(t *testing.T) {
 		want bool
 	}{
 		{name: "One letter difference", src: "cord", dest: "cold", want: true},
-		{name: "Identical words", src: "cold", dest: "cold", want: false}, 
+		{name: "Identical words", src: "cold", dest: "cold", want: false},
 		{name: "Different lengths", src: "cords", dest: "cord", want: false},
-		{name: "Different cases", src: "cOrD", dest: "CoLd", want: false}, 
+		{name: "Different cases", src: "cOrD", dest: "CoLd", want: false},
+		{name: "More than one letter changed", src: "mood", dest: "mode", want: false},
 	}
 
 	for _, test_case := range cases {
