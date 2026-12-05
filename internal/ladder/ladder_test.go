@@ -16,11 +16,11 @@ func TestIsOneLetterApart(t *testing.T) {
 		{name: "More than one letter changed", src: "mood", dest: "mode", want: false},
 	}
 
-	for _, test_case := range cases {
-		t.Run(test_case.name, func(t *testing.T) {
-			got := OneLetterApart(test_case.src, test_case.dest)
-			if got != test_case.want {
-				t.Errorf("OneLetterApart(%q, %q) = %v, want %v", test_case.src, test_case.dest, got, test_case.want)
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			got := OneLetterApart(tc.src, tc.dest)
+			if got != tc.want {
+				t.Errorf("OneLetterApart(%q, %q) = %v, want %v", tc.src, tc.dest, got, tc.want)
 			}
 		})
 	}
